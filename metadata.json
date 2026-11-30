@@ -1,0 +1,6 @@
+{
+  "name": "Talaqqi Murattal Surah Al-Fatihah Irama Jiharkah - PPQ Daarul Anwar",
+  "description": "Aplikasi pembelajaran interaktif Talaqqi Murattal Surah Al-Fatihah Irama Jiharkah PPQ Daarul Anwar dengan pemutar audio talaqqi, panduan tajwid berwarna, dan evaluasi setoran bacaan berkala.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
